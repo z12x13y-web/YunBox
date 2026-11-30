@@ -16,7 +16,7 @@ jobs:
           gh run download 45545487193 --repo "$GITHUB_REPOSITORY" -n YunBox-release-apk -D out
           find out -type f
       - name: release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: apk-45545487193
           name: YunBox apk 45545487193
